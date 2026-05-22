@@ -1,0 +1,65 @@
+class Medicine:
+    def __init__(self, name, price, hospital, category, stock):
+        self.name = name
+        self.price = price
+        self.hospital = hospital
+        self.category = category
+        self.stock = stock
+
+    def use(self):
+        print("Medicine used")
+
+
+class Syrup(Medicine):
+    def use(self):
+        print("Drink syrup")
+
+
+class Tablet(Medicine):
+    def use(self):
+        print("Swallow tablet")
+
+
+class Patient:
+    def __init__(self, name, age):
+        self.name = name
+        self.age = age
+
+
+medicine1 = Syrup("Paracetamol", 25, "Lodz Hospital", "Child", 15)
+medicine2 = Tablet("Anargin", 20, "Lodz Hospital", "Adult", 8)
+medicine3 = Tablet("Dimidrol", 18, "Lodz Hospital", "Adult", 0)
+medicine_list = [medicine1, medicine2, medicine3]
+
+patient1 = Patient("Kevin", 8)
+patient2 = Patient("Sami", 25)
+
+
+for medicine in medicine_list:
+    print("Medicine:", medicine.name)
+    print("Price:", medicine.price)
+    print("Hospital:", medicine.hospital)
+    print("Category:", medicine.category)
+    print("Stock:", medicine.stock)
+
+    medicine.use()
+    if medicine.stock == 0:
+        print("Out of stock")
+
+    print()
+
+
+print("Patient:", patient1.name)
+print("Age:", patient1.age)
+
+print()
+
+print("Patient:", patient2.name)
+print("Age:", patient2.age)
+
+print()
+
+if patient1.age < 12:
+    print(patient1.name, "should use syrup medicines")
+else:
+    print(patient1.name, "can use tablet medicines")
