@@ -9,6 +9,12 @@ class Medicine:
     def use(self):
         print("Medicine used")
 
+    def check_stock(self):
+        if self.stock > 0:
+            print("Medicine available")
+        else:
+            print("Medicine not available")
+
 
 class Syrup(Medicine):
     def use(self):
@@ -43,6 +49,9 @@ for medicine in medicine_list:
     print("Stock:", medicine.stock)
 
     medicine.use()
+
+    medicine.check_stock()
+
     if medicine.stock == 0:
         print("Out of stock")
 
