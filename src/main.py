@@ -31,6 +31,10 @@ class Patient:
         self.name = name
         self.age = age
 
+    def show_info(self):
+        print("Patient:", self.name)
+        print("Age:", self.age)
+
 
 medicine1 = Syrup("Paracetamol", 25, "Lodz Hospital", "Child", 15)
 medicine2 = Tablet("Anargin", 20, "Lodz Hospital", "Adult", 8)
@@ -58,15 +62,12 @@ for medicine in medicine_list:
     print()
 
 
-print("Patient:", patient1.name)
-print("Age:", patient1.age)
+patient1.show_info()
 
 print()
 
-print("Patient:", patient2.name)
-print("Age:", patient2.age)
+patient2.show_info()
 
-print()
 
 if patient1.age < 12:
     print(patient1.name, "should use syrup medicines")
