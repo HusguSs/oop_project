@@ -16,6 +16,18 @@ class Medicine:
             print("Medicine not available")
 
 
+
+
+    def show_info(self):
+        print("Medicine:", self.name)
+        print("Price:", self.price)
+        print("Hospital:", self.hospital)
+        print("Category:", self.category)
+        print("Stock:", self.stock)
+
+
+
+
 class Syrup(Medicine):
     def use(self):
         print("Drink syrup")
@@ -46,11 +58,7 @@ patient2 = Patient("Sami", 25)
 
 
 for medicine in medicine_list:
-    print("Medicine:", medicine.name)
-    print("Price:", medicine.price)
-    print("Hospital:", medicine.hospital)
-    print("Category:", medicine.category)
-    print("Stock:", medicine.stock)
+    medicine.show_info()
 
     medicine.use()
 
@@ -60,6 +68,8 @@ for medicine in medicine_list:
         print("Out of stock")
 
     print()
+
+
 
 
 patient1.show_info()
