@@ -47,6 +47,20 @@ class Patient:
         print("Patient:", self.name)
         print("Age:", self.age)
 
+    def recommend_medicine(self):
+        if self.age < 12:
+            print(self.name, "should use syrup medicines")
+        else:
+            print(self.name, "can use tablet medicines")
+
+
+
+
+
+
+
+
+
 
 medicine1 = Syrup("Paracetamol", 25, "Lodz Hospital", "Child", 15)
 medicine2 = Tablet("Anargin", 20, "Lodz Hospital", "Adult", 8)
@@ -77,9 +91,9 @@ patient1.show_info()
 print()
 
 patient2.show_info()
+print()
+
+patient2.recommend_medicine()
+patient1.recommend_medicine()
 
 
-if patient1.age < 12:
-    print(patient1.name, "should use syrup medicines")
-else:
-    print(patient1.name, "can use tablet medicines")
