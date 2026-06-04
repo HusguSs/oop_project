@@ -70,6 +70,8 @@ medicine_list = [medicine1, medicine2, medicine3]
 patient1 = Patient("Kevin", 8)
 patient2 = Patient("Sami", 25)
 
+patient_list = [patient1, patient2]
+
 
 for medicine in medicine_list:
     medicine.show_info()
@@ -86,14 +88,13 @@ for medicine in medicine_list:
 
 
 
-patient1.show_info()
 
-print()
 
-patient2.show_info()
-print()
+for patient in patient_list:
+    patient.show_info()
+    print()
 
-patient2.recommend_medicine()
-patient1.recommend_medicine()
+for patient in patient_list:
+    patient.recommend_medicine()
 
 
